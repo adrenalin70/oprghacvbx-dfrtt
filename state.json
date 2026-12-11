@@ -93,6 +93,7 @@
    "mail:267927558b41": "2026-12-04",
    "mail:282658982ea5": "2026-12-11",
    "mail:289ecaea78fb": "2026-12-05",
+   "mail:2fa52236b29a": "2026-12-11",
    "mail:2fafe686cdc9": "2026-10-26",
    "mail:31b9f24acb96": "2026-11-12",
    "mail:346c78595d6f": "2026-10-31",
@@ -126,6 +127,7 @@
    "mail:76f51d88e9d0": "2026-11-07",
    "mail:7949b0584125": "2026-10-29",
    "mail:7ab53514e7e7": "2026-11-07",
+   "mail:801346e35a0f": "2026-12-11",
    "mail:87ecca503fca": "2026-11-28",
    "mail:8f46b5b71127": "2026-12-03",
    "mail:93ccb299ff9c": "2026-11-07",
@@ -222,7 +224,7 @@
    "ryanair:/lp/promotion/lets-fly:021026": "2026-10-29",
    "ryanair:/lp/promotion/lets-fly:021126": "2026-12-06",
    "ryanair:/lp/promotion/lowest-fares:061126": "2026-12-05",
-   "ryanair:/lp/promotion/ski-campaign:071226": "2026-12-10",
+   "ryanair:/lp/promotion/ski-campaign:071226": "2026-12-11",
    "ryanair:/lp/promotion/summer-flights:281126": "2026-11-29",
    "ryanair:/lp/promotion/winter-getaways:121026": "2026-10-29",
    "ryanair:/lp/promotion/winter-getaways:251126": "2026-11-26",
@@ -243,6 +245,7 @@
    "airbaltic:block:6706fae12f86": "2026-12-11",
    "airbaltic:block:8377f4b3d047": "2026-12-11",
    "airbaltic:block:94cd2712a507": "2026-12-11",
+   "airbaltic:block:9cf071bc76a6": "2026-12-11",
    "airbaltic:block:cd4bd50a1ee9": "2026-10-26",
    "airbaltic:block:cd787db36ded": "2026-12-11",
    "airbaltic:block:e3e31ff6500f": "2026-11-30",
@@ -264,6 +267,6 @@
   "2026-12-08": 5,
   "2026-12-09": 4,
   "2026-12-10": 2,
-  "2026-12-11": 2
+  "2026-12-11": 5
  }
 }
