@@ -1,6 +1,6 @@
 {
  "fail": {},
- "last_heartbeat": "2026-12-07",
+ "last_heartbeat": "2026-12-14",
  "ok": {
   "Finnair": "2026-12-14",
   "Fırsat siteleri": "2026-12-14",
@@ -72,6 +72,7 @@
    "feed:e651fdc564d4": "2026-11-15",
    "feed:e6972732aa3a": "2026-10-29",
    "feed:eabdfdf11768": "2026-10-28",
+   "feed:f2f3a5f53003": "2026-12-14",
    "feed:f6ec8ede2922": "2026-11-04",
    "feed:ff7236039914": "2026-11-28"
   },
@@ -142,6 +143,7 @@
    "mail:b697c0816bde": "2026-10-30",
    "mail:ba6fcd8d159a": "2026-10-24",
    "mail:bc1b1e3fa56b": "2026-11-29",
+   "mail:c0b8ac41392e": "2026-12-14",
    "mail:c0fb92037e87": "2026-11-14",
    "mail:c15c3044245a": "2026-11-21",
    "mail:c259f1f18122": "2026-11-29",
@@ -156,6 +158,7 @@
    "mail:d119f499ccdf": "2026-11-12",
    "mail:d35d4ec95f09": "2026-10-30",
    "mail:d620237bec9d": "2026-12-05",
+   "mail:d6b6a688adcd": "2026-12-14",
    "mail:d8726238dae9": "2026-11-02",
    "mail:d96646f46412": "2026-11-07",
    "mail:e129752b2112": "2026-11-20",
@@ -210,9 +213,10 @@
    "ryanair:/lp/promotion/flash-sale:271026": "2026-10-28",
    "ryanair:/lp/promotion/great-escapes:021126": "2026-12-06",
    "ryanair:/lp/promotion/great-escapes:061126": "2026-11-08",
-   "ryanair:/lp/promotion/great-escapes:071226": "2026-12-10",
+   "ryanair:/lp/promotion/great-escapes:071226": "2026-12-14",
    "ryanair:/lp/promotion/great-escapes:111226": "2026-12-13",
    "ryanair:/lp/promotion/great-escapes:131126": "2026-11-17",
+   "ryanair:/lp/promotion/great-escapes:151226": "2026-12-14",
    "ryanair:/lp/promotion/great-escapes:171026": "2026-10-29",
    "ryanair:/lp/promotion/great-escapes:201126": "2026-11-20",
    "ryanair:/lp/promotion/great-escapes:241026": "2026-10-25",
@@ -240,6 +244,7 @@
    "airbaltic:banner:df43742e-2b73-47f2-b14d-23a177f08201:2026-11-17 03:45": "2026-11-23",
    "airbaltic:banner:df43742e-2b73-47f2-b14d-23a177f08201:2026-11-27 03:45": "2026-11-30",
    "airbaltic:banner:df43742e-2b73-47f2-b14d-23a177f08201:2026-12-07 06:00": "2026-12-10",
+   "airbaltic:banner:df43742e-2b73-47f2-b14d-23a177f08201:2026-12-14 06:00": "2026-12-14",
    "airbaltic:block:0d2008592e5a": "2026-12-04",
    "airbaltic:block:2e2e59bc81c5": "2026-12-11",
    "airbaltic:block:591ea9e00e7d": "2026-12-04",
@@ -267,6 +272,6 @@
   "2026-12-09": 4,
   "2026-12-10": 2,
   "2026-12-11": 5,
-  "2026-12-14": 1
+  "2026-12-14": 6
  }
 }
